@@ -24,14 +24,18 @@ Week 4:
 - Have Current Location working
 - list of your events
 - being able to add events
+
 Week 5:
 - implementing profiles
 - log in and sign up screens
 - try to finish the messaging system
+
 Week 6:
 - trying to get the coordinators to see the participants inside the app on their map
+
 Week 7:
 -polishing and making everything look nice
+
 Week 8:
 - continue polishing and finishing up
 - ship
