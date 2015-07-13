@@ -10,11 +10,13 @@ First you have a login screen. Then, after you sign in you start out on a screen
 ## Technical
 ### External Services
 I need to use mapKit and location services.
+
 ### Screens
 * login/signup screen. 
 * Screen that has your events all in one place.
 * Screen for creating events.
 * Screen for the individual event with a map and buttons.
+
 ### View/View Controllers/Classes
 
 ### Data Models.
