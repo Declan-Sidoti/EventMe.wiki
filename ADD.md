@@ -34,7 +34,7 @@ Week 6:
 - trying to get the coordinators to see the participants inside the app on their map
 
 Week 7:
--polishing and making everything look nice
+- polishing and making everything look nice
 
 Week 8:
 - continue polishing and finishing up
